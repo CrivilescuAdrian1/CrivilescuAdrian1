@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Adrian 👋
 
-<!--
-**CrivilescuAdrian1/CrivilescuAdrian1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Automation Engineer & Robotics Engineering graduate, transitioning into test automation / SDET / QA roles with a focus on API testing.
 
-Here are some ideas to get you started:
+- 🔭 Currently working on: API testing automation framework (Python/Java)
+- 🌱 Currently learning: Advanced API Testing, CI/CD (GitHub Actions), RPA (UiPath), Playwright
+- 🎓 Background: Robotics Engineering (Transilvania University of Brașov) — thesis on Computer Vision & Multi-Task Learning
+- 💼 Experience: QA Intern at CANAM Brașov — manual & automated testing (Selenium, JUnit, Pytest), Jira, Azure DevOps, 30+ Agile sprints
+- 📫 Contact: [LinkedIn](https://linkedin.com/in/adrian-crivilescu)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tech stack
+`Python` `Java` `Selenium` `Pytest` `JUnit` `Git` `Jira` `Azure DevOps` `SQL`
+
+#### Projects
+_(will be added as I complete them)_
+- 🔗 API Testing Framework — *in progress*
